@@ -1,0 +1,6 @@
+{
+  "name": "Daffodils School, Inder Puri",
+  "description": "Preschool, Montessori-inspired early learning, daycare, and after-school activities in Inder Puri, New Delhi since 1991.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
